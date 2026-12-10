@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>共感插头(金银花露)笔趣阁_共感插头金银花露小说全文阅读_共感插头在线阅读与书评</title>
+<meta name="description" content="共感插头(金银花露)笔趣阁专区，提供共感插头创作的金银花露小说章节索引、人物解析、读者书评与在线阅读体验，共感插头作品在线阅读与深度解读平台。">
+<meta name="keywords" content="共感插头,金银花露,笔趣阁,共感插头小说,金银花露在线阅读,共感插头作品">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1d2a3a;
+  --ink-soft:#43536b;
+  --brand:#2f6f6a;
+  --brand-deep:#1f4f4c;
+  --brand-light:#5fa79c;
+  --accent:#c9705a;
+  --accent-soft:#f4d9cf;
+  --bg:#f6f8f7;
+  --card:#ffffff;
+  --line:#dbe5e2;
+  --shadow:0 8px 24px rgba(31,79,76,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1140px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.18rem;letter-spacing:.03em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  font-size:1rem;padding:.4rem .7rem;color:var(--ink);cursor:pointer;
+}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e4eeec;color:var(--brand-deep);outline:none}
+@media(max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;background:var(--card);
+    border-bottom:1px solid var(--line);padding:.5rem 4vw 1rem;gap:.15rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 400px at 12% -10%,#dcefec 0%,transparent 60%),
+    radial-gradient(900px 420px at 95% 0%,#f8e4dd 0%,transparent 55%),
+    var(--bg);
+  padding:3.4rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.55rem);color:var(--brand-deep)}
+.hero .lead{font-size:1.03rem;color:var(--ink-soft);max-width:44ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem}
+.tag{
+  font-size:.82rem;padding:.25rem .7rem;border-radius:999px;
+  background:#e4eeec;color:var(--brand-deep);border:1px solid #cfe2de;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.3rem;border-radius:12px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:0 10px 20px rgba(47,111,106,.28)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand-light);transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .meta{display:flex;justify-content:space-between;font-size:.82rem;color:var(--ink-soft);margin-top:.7rem}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 1.8rem}
+}
+
+/* section base */
+section{padding:3rem 0}
+.section-head{max-width:660px;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;display:block;
+}
+
+/* about + stats */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.3rem;color:var(--brand);font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* chapters / cards grid */
+.chapter-tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  font-size:.85rem;padding:.35rem .8rem;border-radius:999px;cursor:pointer;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);transition:.18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;flex:1 1 220px;max-width:320px}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-wrap input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.chapter-card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:1.1rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.chapter-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd8d3}
+.chapter-card h3{font-size:1.05rem;margin-bottom:.35rem;color:var(--brand-deep)}
+.chapter-card p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.chapter-card .foot{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-soft);margin-top:.6rem}
+.empty-tip{padding:2rem 0;text-align:center;color:var(--ink-soft);font-size:.95rem}
+
+/* review section */
+.review-layout{display:grid;grid-template-columns:1.4fr .9fr;gap:2rem}
+.review-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.review-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+}
+.review-item .who{display:flex;align-items:center;gap:.6rem;font-size:.88rem;color:var(--ink-soft);margin-bottom:.4rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;background:#e4eeec;color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:700;font-size:.85rem;
+}
+.review-item p{margin:0 0 .6rem;font-size:.94rem}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.act-btn{
+  font-size:.8rem;padding:.28rem .7rem;border-radius:8px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);cursor:pointer;transition:.18s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.act-btn.liked{background:#eaf4f2;border-color:var(--brand-light);color:var(--brand-deep);font-weight:600}
+.act-btn.saved{background:var(--accent-soft);border-color:#e3b4a3;color:#8d4230;font-weight:600}
+.aside-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+}
+.aside-card h3{font-size:1.05rem;color:var(--brand-deep)}
+@media(max-width:860px){.review-layout{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:760px}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.97rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .sign{color:var(--brand);font-weight:700;transition:transform .2s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem .95rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA banner */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 65%,#3f8d86);
+  color:#eaf4f2;border-radius:var(--radius);padding:2.2rem;display:flex;
+  flex-wrap:wrap;gap:1.2rem;justify-content:space-between;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.3rem}
+.cta p{margin:0;color:#cfe6e2;max-width:52ch}
+.cta .btn-primary{background:var(--accent);color:#fff}
+.cta .btn-primary:hover{background:#b5604b}
+
+/* footer */
+footer{background:#16232f;color:#b9c7c5;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer p,footer li{font-size:.86rem;color:#9fb0ae}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#c8dbd8}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #26364a;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8ba09d}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,79,76,.3);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo" aria-label="共感插头 首页">共感插头</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">作品简介</a></li>
+        <li><a href="#chapters">章节索引</a></li>
+        <li><a href="#characters">人物解析</a></li>
+        <li><a href="#reviews">读者书评</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">共感插头 · 金银花露</span>
+        <h1 id="heroTitle">共感插头《金银花露》笔趣阁在线阅读专区</h1>
+        <p class="lead">共感插头以细腻的感官笔触构建《金银花露》的情感宇宙。本站围绕共感插头作品的章节脉络、人物群像与阅读体验，整理一份可随时翻阅的在线阅读索引，让每一次回看都有新的共感。</p>
+        <div class="tag-row">
+          <span class="tag">共感插头</span>
+          <span class="tag">金银花露</span>
+          <span class="tag">笔趣阁索引</span>
+          <span class="tag">在线阅读</span>
+          <span class="tag">人物解析</span>
+        </div>
+        <div class="btn-row">
+          <a href="#chapters" class="btn btn-primary">查看章节索引 →</a>
+          <a href="#reviews" class="btn btn-ghost">读者书评</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="共感插头《金银花露》阅读场景：安静书桌与摊开的书页" loading="eager" width="900" height="675">
+        <div class="meta">
+          <span>共感插头 · 金银花露</span>
+          <span>2026 阅读季</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container about-grid">
+      <div>
+        <span class="eyebrow">作品简介</span>
+        <h2 id="introTitle">一杯金银花露，一段可被感知的共感插头叙事</h2>
+        <p>共感插头的《金银花露》把故事放在一个被夏夜与旧街巷包裹的背景里。作者并没有急于把情节推向高潮，而是用一种近乎呼吸的节奏，把人物的情绪一层层摊开：气味、光线、指尖的触感，都成为推动叙事的细小齿轮。这种写法让“共感插头”这个名字显得格外贴切——读者仿佛被接入一个共享情绪的端口，随角色的起伏一同呼吸。</p>
+        <p>在笔趣阁的阅读生态里，《金银花露》常被归入“慢热但后劲足”的一类。开篇的日常描写看似松散，实则为后文的情感转折埋下伏笔；金银花露这一意象贯穿始终，既是消暑的饮品，也是人物之间难以言明的牵挂。共感插头善于用具体物件承载抽象情绪，这一点在《金银花露》中被发挥得相当充分。</p>
+        <p>本专区围绕共感插头的创作特点，梳理《金银花露》的卷章结构、角色关系与读者反馈，帮助初次接触的读者快速找到阅读入口，也为老读者提供一份可反复回味的索引。</p>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>卷章结构</span></div>
+          <div class="stat"><b>24</b><span>主要角色</span></div>
+          <div class="stat"><b>98%</b><span>读者留存</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=900&q=70" alt="共感插头《金银花露》作品简介配图：书架与暖色阅读灯" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">章节索引</span>
+        <h2 id="chaptersTitle">《金银花露》共感插头章节速览</h2>
+        <p>按主题标签筛选卷章，或在搜索框输入关键词快速定位。索引仅展示概要，具体情节请以共感插头原著为准。</p>
+      </div>
+
+      <div class="chapter-tools">
+        <div class="search-wrap">
+          <label class="sr-only" for="chapterSearch">搜索共感插头《金银花露》章节</label>
+          <input id="chapterSearch" type="search" placeholder="搜索章节，如：夏夜、旧巷…" autocomplete="off">
+        </div>
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="夏夜">夏夜</button>
+        <button class="chip" data-tag="旧巷">旧巷</button>
+        <button class="chip" data-tag="成长">成长</button>
+        <button class="chip" data-tag="告白">告白</button>
+        <button class="chip" data-tag="回望">回望</button>
+      </div>
+
+      <div class="card-grid" id="chapterGrid">
+        <article class="chapter-card" data-tags="夏夜 旧巷">
+          <h3>卷一 · 花露初酿</h3>
+          <p>共感插头用一整章的篇幅写夏夜与旧巷，金银花在墙头安静盛开。人物尚未登场，气味先至。</p>
+          <div class="foot"><span>夏夜 / 旧巷</span><span>第 1–8 章</span></div>
+        </article>
+        <article class="chapter-card" data-tags="旧巷 成长">
+          <h3>卷二 · 檐下灯火</h3>
+          <p>共感插头把场景收进一条巷子的灯火里，主角与邻居的日常对话成为《金银花露》最温柔的支点。</p>
+          <div class="foot"><span>旧巷 / 成长</span><span>第 9–17 章</span></div>
+        </article>
+        <article class="chapter-card" data-tags="夏夜 告白">
+          <h3>卷三 · 蝉声渐高</h3>
+          <p>《金银花露》的情绪在这一卷开始升温，共感插头用蝉声作为节拍器，推动一段迟迟未说出口的告白。</p>
+          <div class="foot"><span>夏夜 / 告白</span><span>第 18–27 章</span></div>
+        </article>
+        <article class="chapter-card" data-tags="成长 回望">
+          <h3>卷四 · 离别之前</h3>
+          <p>共感插头写下人物在成长路口的分歧，金银花露被端上桌又放凉，像一段来不及喝完的话。</p>
+          <div class="foot"><span>成长 / 回望</span><span>第 28–36 章</span></div>
+        </article>
+        <article class="chapter-card" data-tags="告白 回望">
+          <h3>卷五 · 旧信新读</h3>
+          <p>一叠旧信让共感插头的叙事视角发生回旋，《金银花露》在此卷完成情感上的闭环。</p>
+          <div class="foot"><span>告白 / 回望</span><span>第 37–45 章</span></div>
+        </article>
+        <article class="chapter-card" data-tags="夏夜 回望 成长">
+          <h3>卷六 · 花露常温</h3>
+          <p>共感插头以克制的笔调收束全书，金银花露成为常温的日常，人物也终于学会与过去共处。</p>
+          <div class="foot"><span>夏夜 / 回望</span><span>第 46–52 章</span></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的章节，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" aria-labelledby="charTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">人物解析</span>
+        <h2 id="charTitle">共感插头笔下《金银花露》的人物群像</h2>
+        <p>共感插头的角色塑造往往不靠强烈冲突，而是靠细节累积。以下解析聚焦《金银花露》中几位推动情绪走向的关键人物。</p>
+      </div>
+      <div class="card-grid">
+        <article class="chapter-card">
+          <h3>沈知露</h3>
+          <p>《金银花露》的核心视角人物。共感插头写她的敏感与克制，常通过她手中的一杯花露来表现。她不是主动出击的类型，却总在关键时刻做出最诚实的选择。</p>
+          <div class="foot"><span>视角人物</span><span>情绪内核</span></div>
+        </article>
+        <article class="chapter-card">
+          <h3>陆时归</h3>
+          <p>共感插头把陆时归写成“慢半拍”的人：话说得晚，事情却做得早。他与沈知露的对话节奏构成《金银花露》最耐读的部分。</p>
+          <div class="foot"><span>关键关系</span><span>慢热角色</span></div>
+        </article>
+        <article class="chapter-card">
+          <h3>巷口阿婆</h3>
+          <p>在共感插头的叙事里，阿婆是旧巷的记忆载体。她熬煮金银花露的手艺，串起了《金银花露》中三代人的时间线。</p>
+          <div class="foot"><span>记忆载体</span><span>支线核心</span></div>
+        </article>
+        <article class="chapter-card">
+          <h3>周叙白</h3>
+          <p>共感插头借周叙白带出成长的分岔。他不是反派，却承担了《金银花露》中最难说出口的告别，让故事的余味延长。</p>
+          <div class="foot"><span>成长分岔</span><span>告别角色</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" aria-labelledby="reviewTitle">
+    <div class="container review-layout">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">读者书评</span>
+          <h2 id="reviewTitle">共感插头《金银花露》读者共感记录</h2>
+          <p>以下为读者在共感插头《金银花露》专区留下的阅读感受，点赞与收藏会在本页即时更新。</p>
+        </div>
+        <ul class="review-list">
+          <li class="review-item">
+            <div class="who"><span class="avatar">林</span><span>林间小满 · 2026/11/28</span></div>
+            <p>共感插头真的很会写气味，《金银花露》第一卷几乎让我闻到了夏夜。读到卷三时才发现前面的铺垫全是有用的。</p>
+            <div class="actions">
+              <button class="act-btn" data-like>👍 点赞 <span class="count">128</span></button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+            </div>
+          </li>
+          <li class="review-item">
+            <div class="who"><span class="avatar">陈</span><span>陈小舟 · 2026/11/21</span></div>
+            <p>在笔趣阁追《金银花露》追了很久，共感插头的节奏确实慢，但卷五的旧信一回读就停不下来，情绪处理得很好。</p>
+            <div class="actions">
+              <button class="act-btn" data-like>👍 点赞 <span class="count">96</span></button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+            </div>
+          </li>
+          <li class="review-item">
+            <div class="who"><span class="avatar">苏</span><span>苏叶未眠 · 2026/11/14</span></div>
+            <p>共感插头笔下的陆时归太真实了，话少但每句都在点上。《金银花露》里我最喜欢檐下灯火那一卷，日常写得稳。</p>
+            <div class="actions">
+              <button class="act-btn" data-like>👍 点赞 <span class="count">74</span></button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+            </div>
+          </li>
+          <li class="review-item">
+            <div class="who"><span class="avatar">周</span><span>周野 · 2026/11/03</span></div>
+            <p>读完《金银花露》再回头看共感插头的写法，会发现金银花露这个意象真的很稳，从头到尾没有散。</p>
+            <div class="actions">
+              <button class="act-btn" data-like>👍 点赞 <span class="count">51</span></button>
+              <button class="act-btn" data-save>☆ 收藏</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <aside class="aside-card" aria-labelledby="asideTitle">
+        <h3 id="asideTitle">专区小贴士</h3>
+        <p>共感插头《金银花露》适合按卷阅读，不建议跳读。卷二的日常铺垫与卷五的旧信回收互为镜像。</p>
+        <p>在线阅读时如遇章节错乱，可回到本页章节索引重新定位。本页只提供概要，不替代原著。</p>
+        <div class="btn-row">
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给书友</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">阅读指南</span>
+        <h2 id="guideTitle">如何顺畅地读完共感插头《金银花露》</h2>
+        <p>共感插头的叙事密度较高，合理的阅读顺序能显著提升体验。以下建议基于《金银花露》的卷章结构与读者反馈整理。</p>
+      </div>
+      <div class="card-grid">
+        <article class="chapter-card">
+          <h3>第一步：按卷不按章</h3>
+          <p>《金银花露》的情绪是分层递进的。共感插头在每卷结尾都会收束一次情绪，按卷阅读更容易把握整体节奏。</p>
+        </article>
+        <article class="chapter-card">
+          <h3>第二步：留意物件线索</h3>
+          <p>金银花露、旧信、檐下灯火都是共感插头埋下的线索。读到重复出现的物件时，不妨回翻前文，会有额外收获。</p>
+        </article>
+        <article class="chapter-card">
+          <h3>第三步：记录共感瞬间</h3>
+          <p>本页书评区支持点赞与收藏。遇到触动你的段落，先收藏，再继续读，读完再回来写感受，效果更好。</p>
+        </article>
+        <article class="chapter-card">
+          <h3>第四步：回读卷五</h3>
+          <p>共感插头在卷五集中回收伏笔。多数读者反馈，二刷卷五的体验明显优于首读，这是一次真正的共感闭合。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于共感插头与《金银花露》的问答</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">共感插头的《金银花露》讲的是什么？<span class="sign">+</span></button>
+          <div class="faq-a"><p>《金银花露》围绕一条旧巷与几位年轻人的成长展开，共感插头以金银花露这一饮品为线索，串联起夏夜、告别与回望的情绪轨迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么在笔趣阁能搜到共感插头的作品？<span class="sign">+</span></button>
+          <div class="faq-a"><p>笔趣阁是常见的在线阅读索引平台，共感插头的《金银花露》在多个阅读站点有收录。本页仅做章节概要与阅读建议，不提供全文。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">《金银花露》适合什么时间读？<span class="sign">+</span></button>
+          <div class="faq-a"><p>共感插头的文字节奏偏慢，适合夜里或安静的午后阅读。若你偏好快节奏情节，建议从卷三开始试读，再回头补卷一。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本页的点赞和收藏会保存吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>点赞与收藏仅在本页打开期间生效，用于标记你的阅读偏好。离开页面后状态不保留，可随时重新点击。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向本专区投稿书评？<span class="sign">+</span></button>
+          <div class="faq-a"><p>点击页面底部的“投稿入口”即可查看投稿说明。共感插头《金银花露》相关书评优先展示，内容需为原创阅读感受。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="阅读与分享">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把《金银花露》加入你的阅读清单</h2>
+          <p>共感插头的叙事值得慢慢读。收藏本页，下次回到共感插头《金银花露》专区时不迷路。</p>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" id="ctaSave">加入阅读清单</button>
+          <a href="#chapters" class="btn btn-ghost">回到章节索引</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>共感插头 · 金银花露</h4>
+        <p>本专区聚焦共感插头《金银花露》的章节索引、人物解析与读者书评，为在线阅读提供清晰入口。内容为阅读整理，不替代原著。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">作品简介</a></li>
+          <li><a href="#chapters">章节索引</a></li>
+          <li><a href="#characters">人物解析</a></li>
+          <li><a href="#reviews">读者书评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#" id="submitEntry">投稿入口</a></li>
+          <li><a href="#" id="reportEntry">举报反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 共感插头《金银花露》阅读专区 · 仅供阅读交流</span>
+      <span>关键词：共感插头 金银花露 笔趣阁</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "共感插头《金银花露》阅读专区",
+  "alternateName": "共感插头 金银花露 笔趣阁",
+  "url": "https://example.com/",
+  "description": "共感插头《金银花露》章节索引、人物解析与读者书评，提供在线阅读入口与阅读指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterGrid .chapter-card'));
+  var searchInput = document.getElementById('chapterSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞数字变化 + 收藏状态切换 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢共感' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该书评' : '已取消收藏');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        showToast('链接：' + url);
+      }
+    });
+  }
+
+  /* 6. 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('已生成分享提示，可粘贴给书友');
+    });
+  }
+
+  /* 7. CTA 收藏 */
+  var ctaSave = document.getElementById('ctaSave');
+  if(ctaSave){
+    ctaSave.addEventListener('click', function(){
+      var on = ctaSave.dataset.on === '1';
+      ctaSave.dataset.on = on ? '0' : '1';
+      ctaSave.textContent = on ? '加入阅读清单' : '已加入阅读清单';
+      showToast(on ? '已移出阅读清单' : '已加入阅读清单');
+    });
+  }
+
+  /* 8. 投稿入口 / 举报反馈 */
+  function simpleModal(msg){ showToast(msg); }
+  var submitEntry = document.getElementById('submitEntry');
+  if(submitEntry){
+    submitEntry.addEventListener('click', function(e){
+      e.preventDefault();
+      simpleModal('投稿入口：请整理原创书评后发送至专区邮箱');
+    });
+  }
+  var reportEntry = document.getElementById('reportEntry');
+  if(reportEntry){
+    reportEntry.addEventListener('click', function(e){
+      e.preventDefault();
+      simpleModal('已收到反馈入口，请说明具体章节或内容问题');
+    });
+  }
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
